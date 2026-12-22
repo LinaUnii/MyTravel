@@ -790,14 +790,109 @@ body button:enabled:not(section button):active,.photos a:active{scale:.94}
 <path d="M126 55L345 51"/><use href="#tree" transform="translate(79 224) scale(.78)"/><use href="#tree" x="150" y="221"/><use href="#tree" transform="translate(499 222) scale(1.25)"/>
 <path d="M14 249Q160 187 551 216V260" fill="#60dacf"/><path d="M180 233h55m37-8h52m66 10h98" stroke="white" stroke-linecap="round"/></svg>
 <em>SINGAPORE　/　2027</em><h1>新加坡行程規劃</h1><b>01.07 – 01.10　 ·　 4 天 3 夜</b><div id="countdown"></div></figure>
-<main></main><footer>依原旅遊小書整理，航班、開放及入場時間請以票券和最新公告為準。</footer>
+<div id="syncBar" hidden style="text-align:center;padding:10px;font-size:14px;color:#26194b" role="status"><span>連線中…</span>　<button>複製共享連結</button></div><main></main><footer>依原旅遊小書整理，航班、開放及入場時間請以票券和最新公告為準。</footer>
 <script>
 const data={"2": [["08:20", "CI 0753 桃園 → 新加坡", "13:05 抵達，辦完入境先搭地鐵去飯店"], ["15:30", "入住 Hotel Mi Rochor", "先放行李、休息一下，不要排太滿"], ["16:30", "魚尾獅公園", "經典合照點，順便看濱海灣天際線"], ["17:00", "金沙酒店周邊", "只吃輕食墊肚子，正餐留到晚上"], ["17:45", "濱海灣花園・雲霧林", "09:00–21:00，最後入場 20:00，逛到 19:00"], ["19:00", "晚餐：Jurassic Nest", "超級樹旁美食廣場，最後點餐 20:30"], ["19:45", "花園擊樂 Garden Rhapsody", "超級樹燈光秀，每晚 19:45 與 20:45"], ["21:00", "Spectra 光影水舞", "金沙事件廣場，免費約 15 分鐘"], ["21:30", "甜點・漫步海灣", "Rasapura Masters 營業到 23:00，叻沙可加碼"], ["22:15", "回飯店休息", "累了就直接叫 Grab 回去"]], "3": [["09:00", "亞坤咖椰吐司（遠東廣場）", "創始店平日 07:30 起，炭烤吐司配半熟蛋"], ["09:45", "福康寧隧道（選配）", "排隊超過 30 分鐘就跳過，輕鬆為主"], ["10:45", "舊希爾街警察局", "彩虹窗外觀拍照 15–20 分鐘即可"], ["11:15", "牛車水・佛牙寺龍華院", "07:00–17:00 開放，順逛老街"], ["12:00", "天天海南雞飯（麥士威）", "必比登推介，週二至週日 08:30–20:00"], ["13:30", "蘇丹回教堂・阿拉伯街", "週五不開放參觀，只看外觀與街景"], ["14:00", "哈芝巷咖啡廳下午茶", "塗鴉牆好拍，找間舒服的店坐下"], ["15:30", "回飯店休息", "補眠補水，可順逛小印度彩色老房"], ["17:00", "出發前往國家體育場", "晚餐先吃好，詳見下一頁演唱會日"], ["20:00", "周杰倫演唱會", "18:30 入場，最近地鐵站 Stadium（CC6）"]], "4": [["15:30", "回飯店休息", "換好舒服的鞋，包包越小越好"], ["16:45", "先吃晚餐", "飯店附近或 Kallang Wave Mall，別空腹進場"], ["17:15", "出發", "搭地鐵到 Stadium（CC6），步行約 2 分鐘"], ["18:00", "抵達周邊", "買水可到 FairPrice（Kallang Wave Mall）較便宜"], ["18:30", "開放入場", "周邊商品視排隊情況，不強求"], ["20:00", "開演", "耳塞備著；寄物 S$10 不退費，盡量不帶大包"], ["散場後", "不要搶第一波", "Exit B 較不擠；A 出口約排 15–30 分鐘"], ["回程", "散步到別站", "Mountbatten 站步行約 11–16 分鐘，人較少"], ["回程", "Grab 叫車", "上車點很混亂，建議多走一段路再叫"], ["出發前", "確認事項", "查 Sports Hub 禁帶物品；專用接駁車資訊"]], "5": [["10:00", "松發肉骨茶", "必比登推介，營業時間待確認（見下方）"], ["11:30", "新加坡纜車", "港灣站搭乘約 15 分鐘到聖淘沙"], ["12:15", "Skyline Luge 斜坡滑車", "10:00–21:30，約 15–20 分鐘，小雨也能玩"], ["14:00", "午餐：Coastes", "西羅索海灘邊，週六 09:00–22:30"], ["15:00", "海灘散步・拍照", "腳踩沙灘、走走停停就好"], ["16:00", "巴拉灣海灘・吊橋", "走吊橋到亞洲大陸最南端"], ["17:00", "咖啡廳・自由時間", "Standard Bread、Tanjong Beach Club 皆可"], ["18:00", "搭車返回市區", "週五至週日 18:00–21:00 有免費海灘接駁"], ["19:00", "老巴剎沙嗲街", "週末約 15:00 起，福建麵、甘蔗汁必點"], ["20:30", "克拉碼頭夜景（彈性）", "累了就直接回飯店"]], "6": [["10:00", "松發肉骨茶", "同樣照原計畫，早餐＋午餐一次解決"], ["11:30", "聖淘沙快線", "搭 Sentosa Express，單程約 S$4"], ["12:15", "S.E.A. 水族館", "室內行程，營業時間出發前請再查"], ["14:00", "WEAVE 輕食午餐", "度假村內餐廳，不怕淋雨"], ["15:00", "Standard Bread", "週六 08:30–20:30，麵包控的下午茶"], ["16:00", "逛商場", "度假村內商場，躲雨又能買紀念品"], ["17:00", "自由時間", "咖啡店窩一下，或提早回市區"], ["18:00", "返回市區", "雨勢大時優先搭 Grab 或快線"], ["19:00", "老巴剎室內攤位", "點沙嗲、福建麵，雨天也可以吃"], ["20:30", "回飯店休息", "不勉強再外出"]], "7": [["08:00", "起床整理行李", "提早打包，護照、證件放隨身包"], ["08:45", "退房，搭 Grab 到機場", "車程約 30 分鐘，或搭地鐵到樟宜機場站"], ["09:30", "星耀樟宜 Jewel・早餐", "先逛再吃，餐廳選擇很多"], ["10:00", "雨漩渦・森林谷", "白天看瀑布，燈光秀只在晚上"], ["10:30", "買伴手禮", "Kele、Mdm Ling、Bengawan Solo 等，見伴手禮頁"], ["11:25", "報到與託運", "建議起飛前 3 小時辦理，櫃檯約提前 60 分鐘截止"], ["12:15", "午餐與免稅店", "太早進去的話，可以在 Jewel 慢慢吃"], ["14:25", "CI 0754 新加坡 → 桃園", "19:05 抵達，航廈請以電子機票為準"]], "8": [["叫車", "Uber 在新加坡不能用", "改用 Grab（也有 Gojek、TADA、Ryde），需網路與綁卡"], ["地鐵", "感應信用卡進出站", "Visa／Mastercard／Amex 或手機錢包，進出都要刷"], ["卡片", "出發前先確認", "台灣卡能否直接刷地鐵，官網未明確說明"], ["通行證", "遊客通行證不一定划算", "1 至 4 天 S$17–37，不含聖淘沙快線，單趟刷卡較簡單"], ["機場", "機場到飯店", "地鐵樟宜機場站→丹那美拉轉乘→武吉士，約 30 分鐘"], ["機場", "或搭計程車／Grab", "預估 S$15–18，機場附加費可能再加，約 15 分鐘"], ["飯店", "離地鐵站很近", "Hotel Mi Rochor 到 Rochor 站步行約 2 分鐘"], ["聖淘沙", "纜車與快線", "纜車去、Sentosa Express 或免費接駁回，約 S$4"], ["市區", "下雨或在金融區", "計程車只在招呼站載客，雨天很難攔，改用 Grab"], ["演唱會", "搭地鐵最穩", "Rochor 到 Promenade 轉環線，到 Stadium（CC6）"]], "9": [["鳳梨酥", "Bengawan Solo", "樟宜機場有櫃位，招牌鳳梨塔與班蘭戚風蛋糕"], ["餅乾", "Cookie Museum", "尼拉叻沙、辣椒螃蟹等新加坡風味口味"], ["肉乾", "Kele（牛車水・Jewel）", "傳統糕點與肉乾，注意回台檢疫限制"], ["清真", "Mdm Ling Bakery", "Jewel #01-231，清真認證糕點"], ["咖椰", "亞坤咖椰醬", "整罐帶回家，早餐配吐司"], ["茶", "1872 Clipper Tea", "新加坡茶品牌，送人有質感"], ["點心", "Violet Oon", "鳳梨酥與蛋糕類點心，包裝漂亮"], ["零食", "Irvin's 鹹蛋魚皮", "人氣鹹蛋魚皮零食"], ["果醬", "Straits Preserves", "新加坡司令酒風味果醬"], ["調味", "Anthony the Spice Maker", "肉骨茶香料包，回家自己煮"]], "10": [["1", "台灣信用卡能不能刷地鐵", "不行的話，備少量現金或買儲值卡"], ["2", "華航 CI 0754 航廈", "看電子機票或華航 App"], ["3", "松發肉骨茶開門時間", "官網與平台寫法不同：09:30／11:00"], ["4", "花園擊樂時間", "19:45 與 20:45，以現場公告為準"], ["5", "蘇丹回教堂", "週五不開放參觀，只看外觀"], ["6", "聖淘沙纜車與滑車", "雷雨天會停駛，看天氣決定"], ["7", "演唱會當天", "禁帶物品、散場結束時間、是否有接駁"], ["8", "Grab 與網路", "先下載 App、綁卡、準備好網卡或漫遊"], ["9", "雨季", "1 月常有雨，帶輕便傘與薄外套"], ["10", "已移除", "teamLab 不排入，這頁不用再查"]]}
 </script><script>
 const main=document.querySelector('main'),nav=document.querySelector('nav'),H='Hotel Mi Rochor 89 Short Street',N='National Stadium Singapore',C='Changi Airport',J='Jewel Changi Airport',R='Resorts World Sentosa'
 let page=0,day=0,rain=false,state={custom:[]}
 try{state=JSON.parse(localStorage.sg27||'null')||state}catch{}
-function save(){try{localStorage.sg27=JSON.stringify(state)}catch{document.querySelector('footer').textContent='此瀏覽器無法儲存進度，關閉後會重設。'}}
+const room=location.hash.slice(1),shared=/^[A-Za-z0-9_-]{8,64}$/.test(room)
+let pushTrip=()=>{}
+addEventListener('hashchange',()=>location.reload())
+if(shared)main.inert=true
+async function connectTrip(){
+ const bar=document.getElementById('syncBar'),msg=bar.querySelector('span'),btn=bar.querySelector('button')
+ bar.hidden=false
+ const say=s=>msg.textContent=s
+ btn.onclick=async()=>{try{await navigator.clipboard.writeText(location.href);btn.textContent='已複製';setTimeout(()=>btn.textContent='複製共享連結',1800)}catch{prompt('複製完整連結',location.href)}}
+ let busy=0,latest,base,failed=false,paused=false
+ const json=JSON.stringify,copy=structuredClone
+ function stop(e){
+ failed=true;main.inert=true
+ say('未同步 · '+(e.code||e.message||'請檢查網路與權限')+'，請重新整理')
+ if(busy)alert('變更未確認同步，請先用快捷選單下載備份，再重新整理核對。')
+ }
+ const current=()=>copy({state,book})
+ const read=s=>{const d=s.data(),v=JSON.parse(d.payload);window.checkTrip({...v,format:'SG27',version:1,created:new Date().toISOString()});return {...v,rev:d.rev}}
+ function show(){
+ if(failed||busy||!latest)return
+ if(base&&latest.rev<=base.rev)return
+ const f=document.getElementById('entry')
+ if(base&&((f&&(f.elements.amount.value||f.elements.note.value||f.contains(document.activeElement)))||main.querySelector('form input[placeholder="還想帶什麼？"]')?.value||document.activeElement?.id==='fx')){
+ say('旅伴有更新 · 完成輸入後顯示');paused=true;return}
+ paused=false
+ base=copy(latest);state=copy(base.state);book=copy(base.book)
+ main.inert=false
+ if([1,3,4].includes(page))render()
+ say('已同步')
+ }
+ setInterval(()=>{if(paused)show()},700)
+ const receive=d=>{if(!latest||latest.rev<d.rev)latest=d;show()}
+ function merge(old,next,remote){
+ const out=copy(remote)
+ const same=(a,b)=>json(a)===json(b)
+ function change(a,b,c,put){
+ if(same(a,b))return
+ if(!same(a,c)&&!same(b,c))throw Error('同一項已被修改')
+ put(b)
+ }
+ for(const k of Object.keys(next.state)){
+ if(/^c\d+$/.test(k)&&!same(old.state.custom,remote.state.custom)&&!same(old.state[k],next.state[k]))throw Error('補充清單已更新')
+ change(old.state[k],next.state[k],remote.state[k],v=>out.state[k]=v)
+ }
+ for(const k of ['names','stamp','rate'])change(old.book[k],next.book[k],remote.book[k],v=>out.book[k]=v)
+ const rows=b=>new Map(b.book.rows.map(r=>[r.id,r]))
+ const a=rows(old),b=rows(next),c=rows(remote)
+ for(const id of new Set([...a.keys(),...b.keys()]))change(a.get(id),b.get(id),c.get(id),v=>v?c.set(id,v):c.delete(id))
+ out.book.rows=[...c.values()]
+ return out
+ }
+ try{
+ const sdk='https://www.gstatic.com/firebasejs/11.10.0/firebase-'
+ const [app,auth,db]=await Promise.all(['app','auth','firestore'].map(n=>import(sdk+n+'.js')))
+ const projectId='singapore-2027-3380a'
+ const client=app.initializeApp({projectId,authDomain:projectId+'.firebaseapp.com',apiKey:'AIzaSyC8Cznt-4BOvjab4FNNfRKBafx86azPg7E',appId:'1:327481680228:web:c477ed069b190158325a71'})
+ const user=auth.getAuth(client)
+ await user.authStateReady()
+ if(!user.currentUser)await auth.signInAnonymously(user)
+ const store=db.getFirestore(client),ref=db.doc(store,'trips',room)
+ const write=(tx,v,rev)=>{tx.set(ref,{payload:json({state:v.state,book:v.book}),rev});return {...v,rev}}
+ let first=await db.getDocFromServer(ref)
+ if(!first.exists()){
+ const seed=current()
+ if(confirm('這份共享手帳尚未建立。要將這個瀏覽器的清單、暱稱、匯率和帳目複製到雲端嗎？按取消可先回原手帳。')){
+ seed.book.rows.forEach(r=>r.id=crypto.randomUUID())
+ receive(await db.runTransaction(store,async tx=>{const s=await tx.get(ref);return s.exists()?read(s):write(tx,seed,1)}))
+ }else{location.replace(location.href.split('#')[0]);return}
+ }else receive(read(first))
+ let queue=Promise.resolve()
+ pushTrip=()=>{
+ if(!base||failed)return
+ const old=base,next=current()
+ base={...next,rev:old.rev}
+ busy++;say('同步中…')
+ queue=queue.then(async()=>{
+ if(failed)return
+ const v=await db.runTransaction(store,async tx=>{
+ const remote=read(await tx.get(ref))
+ return write(tx,merge(old,next,remote),remote.rev+1)
+ })
+ busy--
+ if(!busy&&json(next)===json({state:v.state,book:v.book})){base.rev=v.rev;say('已同步')}
+ receive(v)
+ }).catch(stop)
+ }
+ db.onSnapshot(ref,{includeMetadataChanges:true},s=>{
+ if(failed||s.metadata.hasPendingWrites)return
+ if(s.metadata.fromCache){say('等待連線');main.inert=true;return}
+ try{main.inert=false;if(!busy&&!paused)say('已同步');receive(read(s))}catch(e){stop(e)}
+ },stop)
+ addEventListener('beforeunload',e=>{if(busy){e.preventDefault();e.returnValue=''}})
+ }catch(e){stop(e)}
+}
+
+function save(){if(shared)return pushTrip();try{localStorage.sg27=JSON.stringify(state)}catch{document.querySelector('footer').textContent='此瀏覽器無法儲存進度，關閉後會重設。'}}
 data[3]=[...data[3].slice(0,8),...data[4].slice(1,9)]
 data[3][12][1]='周杰倫演唱會・國家體育場'
 data[6][2][1]='新加坡海洋生態館'
@@ -934,7 +1029,7 @@ draw(k);photos(k)
 main.innerHTML='<h2>住宿與航班</h2><article><b>Hotel Mi Rochor</b><p>89 Short Street · Rochor 站附近</p>'+link(H)+link(H,true)+'<p>1/7　CI 0753　桃園 08:20 → 新加坡 13:05<br>1/10　CI 0754　新加坡 14:25 → 桃園 19:05</p></article><h2>交通攻略</h2>'+data[8].map((a,i)=>card(a,i,8)).join('')
 }else{
 let groups={'證件與票券':['護照','機票與住宿訂單','入境資料','旅遊保險資料','周杰倫演唱會門票','景點票券','信用卡與新幣'],'隨身物品':['手機與充電線','行動電源','英規轉接頭','耳塞與小包','個人常備藥'],'衣物與盥洗':['換洗衣物與睡衣','好走的鞋與涼鞋','盥洗用品','防曬用品','隱形眼鏡與備用眼鏡']}
-main.innerHTML='<aside><h2>'+(page===1?'出發前清點':'伴手禮採買')+'</h2><output></output></aside><progress style="width:100%"></progress><small>進度保存在這個瀏覽器</small>'+(page===3?'<article>'+data[9].map(([t,n,b],i)=>check('g'+i,n,b)).join('')+'</article>':Object.entries(groups).map(([g,l])=>'<article><b>'+g+'</b>'+l.map(n=>check(n,n)).join('')+'</article>').join('')+'<article><b>出發前再確認</b>'+data[10].slice(0,9).map(([t,n,b])=>check('t'+t,n,b)).join('')+'</article><article><b>我的補充清單</b>'+state.custom.map((s,i)=>check('c'+i,s.replaceAll('&','&amp;').replaceAll('<','&lt;'))).join('')+'<form><input maxlength=60 placeholder="還想帶什麼？" required><button>新增</button></form></article>')
+main.innerHTML='<aside><h2>'+(page===1?'出發前清點':'伴手禮採買')+'</h2><output></output></aside><progress style="width:100%"></progress><small>'+(shared?'與旅伴共享進度':'進度保存在這個瀏覽器')+'</small>'+(page===3?'<article>'+data[9].map(([t,n,b],i)=>check('g'+i,n,b)).join('')+'</article>':Object.entries(groups).map(([g,l])=>'<article><b>'+g+'</b>'+l.map(n=>check(n,n)).join('')+'</article>').join('')+'<article><b>出發前再確認</b>'+data[10].slice(0,9).map(([t,n,b])=>check('t'+t,n,b)).join('')+'</article><article><b>我的補充清單</b>'+state.custom.map((s,i)=>check('c'+i,s.replaceAll('&','&amp;').replaceAll('<','&lt;'))).join('')+'<form><input maxlength=60 placeholder="還想帶什麼？" required><button>新增</button></form></article>')
 main.querySelectorAll('article').forEach(card=>{
  const row=document.createElement('div')
  row.className='bulk'
@@ -973,7 +1068,7 @@ let [name,url,src]=album[i];return `<a target="_blank" rel="noopener" href="${sr
 let book={names:['我','旅伴'],rows:[],rate:24,stamp:'示例匯率，請更新或手動輸入'}
 try{book=JSON.parse(localStorage.sinWallet27)||book}catch{}
 const el=id=>document.getElementById(id),money=c=>'NT$'+(c/100).toLocaleString('zh-TW',{maximumFractionDigits:2}),esc=t=>String(t).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;')
-function persist(){try{localStorage.sinWallet27=JSON.stringify(book)}catch{alert('瀏覽器無法保存，離開前請匯出明細。')}}
+function persist(){if(shared)return pushTrip();try{localStorage.sinWallet27=JSON.stringify(book)}catch{alert('瀏覽器無法保存，離開前請匯出明細。')}}
 function calc(){
 let f=el('entry').elements
 let c=Math.round((Number(f.amount.value)*(f.unit.value==='SGD'?Number(el('fx').value):1)+1e-9)*100)
@@ -1023,7 +1118,7 @@ ${names.map((n,i)=>n+'　已付 '+money(paid[i])+'　應攤 '+money(share[i])).j
 ${r?'<button onclick="wallet()">取消修改</button>':''}
 <small>每筆鎖定當下匯率。均分若多 0.01 元，由付款人負擔。</small></article>
 <aside><h2>消費明細 · ${book.rows.length}</h2><button onclick="csv()">匯出 CSV</button></aside>
-<small>僅存在這台裝置的瀏覽器，請定期匯出備份。</small>
+<small>${shared?'與旅伴共享帳目，請定期備份。':'僅存在這台裝置的瀏覽器，請定期匯出備份。'}</small>
 ${book.rows.map((x,i)=>`<article>1/${7+x.d} · ${x.kind}　<b>${esc(x.note)}</b><br>${x.unit} ${x.amount}　→　${money(x.c)} <small>${x.rate?'× 匯率 '+x.rate:''}</small><br>${names[x.p]} 付 · ${x.s?'只算'+names[x.s-1]:'均分'} <button onclick="wallet(${i});el('entry').scrollIntoView({block:'center'})">修改</button><button onclick="if(confirm('刪除這筆支出？')){book.rows.splice(${i},1);persist();wallet()}">刪除</button></article>`).reverse().join('')}</div>`
 let form=el('entry'),f=form.elements
 form.oninput=calc
@@ -1034,11 +1129,11 @@ let c=calc()
 if(!Number.isSafeInteger(c)||c<1)return alert('請檢查金額和匯率')
 let x={c,d:+f.date.value,cat:+f.cat.value,kind:f.cat.selectedOptions[0].textContent,unit:f.unit.value,amount:+f.amount.value,p:+f.payer.value,s:+f.split.value,note:f.note.value.trim(),rate:f.unit.value==='SGD'?+el('fx').value:null}
 if(x.rate&&el('stamp').textContent.includes('示例')&&!confirm('目前使用示例匯率，確定入帳？'))return
-book.rows[r?index:book.rows.length]=x
+if(shared)x.id=r?.id||crypto.randomUUID();book.rows[r?index:book.rows.length]=x
 day=x.d;persist();wallet();el('wallet').scrollIntoView();sparkle(el('wallet').querySelector('h2')||el('wallet'),true)
 }
 calc()
-if(!r&&book.stamp.includes('示例'))refreshRate()
+if(!shared&&!r&&book.stamp.includes('示例'))refreshRate()
 }
 function renamePair(){
 let a=prompt('第一位暱稱',book.names[0])?.trim(),b=a&&prompt('第二位暱稱',book.names[1])?.trim()
@@ -1186,6 +1281,12 @@ function validate(v){
  }
  return v
 }
+window.checkTrip=validate
+if(shared){
+ $('pick').hidden=true
+ $('pick').style.display='none'
+ connectTrip()
+}
 file.onchange=async()=>{
  const f=file.files[0],id=++seq;if(!f)return
  try{
@@ -1197,7 +1298,7 @@ file.onchange=async()=>{
  }catch{if(id===seq){clear();status.textContent='無法辨識這份備份，原資料未變更。請選擇手帳匯出的 JSON 檔。'}}
 }
 restore.onclick=()=>{
- if(!pending)return
+ if(shared||!pending)return
  try{
  const old=localStorage.getItem('sg27')
  localStorage.setItem('sg27',JSON.stringify(pending.state))
